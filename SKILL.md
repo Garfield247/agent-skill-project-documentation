@@ -16,7 +16,7 @@ description: >-
 ## 1. 核心铁律与绝对红线 (Core Redlines)
 
 1. 🚨 **人机三态正交文档治理门禁**：
-   - 第一态（AI 规则态：`<project>/AGENTS.md`，按需 Git 追踪，单文件 ≤ 200 行）；
+   - 第一态（AI 规则态：根级 `<project>/AGENTS.md` ≤ 200 行，及高危公共底座/脚本目录局部 `<pkg>/AGENTS.md` ≤ 80 行就近门卫与 `Sync-On-Add` 同频准入登记，按需 Git 追踪）；
    - 第二态（人类演进基线 / 目标态 SSOT：`project_wiki/` 或 `docs/`，必须 Git 追踪；存量割裂时经代码交叉核验动态纠偏）；
    - 第三态（瞬态/过程报告态：**禁止 Git 追踪**，优先写入系统会话专属隔离目录或 `/tmp/`；若项目已存在被忽略的 `.scratch/` 可写入，**严禁在团队仓库擅自篡改 `.gitignore` 制造无关 diff**）。
 2. 🚨 **代码-文档双向对齐与割裂自愈铁律 (Doc-Code Sync & Drift-Healing Gate)**：
